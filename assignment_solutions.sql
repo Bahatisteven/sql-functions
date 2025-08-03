@@ -1,6 +1,4 @@
 -- SQL Functions Assignment Solutions
--- Author: BAHATI Steven
--- Date: 2025-08-03
 
 -- 1. Concatenate first and last name as full_name.
 SELECT employee_id, CONCAT(first_name, ' ', last_name) AS full_name FROM employees;
